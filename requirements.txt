@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+pillow
+pytesseract
+google-genai
+torch
+transformers
+huggingface_hub
+pandas
+scikit-learn
