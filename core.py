@@ -267,7 +267,7 @@ class GeminiAnalyzer:
                 raise
             except Exception as e:
                 s = str(e)
-                if any(k in s for k in ("503", "UNAVAILABLE", "429", "timed out", "Timeout")):
+               if any(k in s for k in ("503", "504", "500", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429", "timed out", "Timeout")):
                     time.sleep(2 * (attempt + 1))
                     continue
                 raise AIError(self._friendly(s))
